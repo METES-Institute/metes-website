@@ -41,7 +41,7 @@ function renderNav(activePage) {
   const navLinks = [
     { href: 'curriculum.html', label: labels.curriculum, page: 'curriculum' },
     { href: 'members.html', label: labels.members, page: 'members' },
-    { href: 'index.html', label: labels.forum, page: 'forum' },
+    { href: 'forum.html', label: labels.forum, page: 'forum' },
     { href: 'news.html', label: labels.news, page: 'news' },
   ].filter(l => typeof isEnabled === 'undefined' || isEnabled('page.' + l.page));
 

@@ -1381,7 +1381,7 @@ const dataByLang = {
       "content": [
         {
           "title": "아티클",
-          "desc": "index.html",
+          "desc": "forum.html",
           "extra1": "",
           "extra2": "",
           "img": ""
@@ -1395,7 +1395,7 @@ const dataByLang = {
         },
         {
           "title": "Forum",
-          "desc": "index.html",
+          "desc": "forum.html",
           "extra1": "",
           "extra2": "",
           "img": ""
@@ -2893,7 +2893,7 @@ const dataByLang = {
       "content": [
         {
           "title": "Article",
-          "desc": "index.html",
+          "desc": "forum.html",
           "extra1": "",
           "extra2": "",
           "img": ""
@@ -2907,7 +2907,7 @@ const dataByLang = {
         },
         {
           "title": "meister Forum",
-          "desc": "index.html",
+          "desc": "forum.html",
           "extra1": "",
           "extra2": "",
           "img": ""

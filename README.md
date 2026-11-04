@@ -1,6 +1,6 @@
 # METES 웹사이트 — 운영 & 인수인계 가이드
 
-- **사이트 주소**: https://metes-institute.github.io/metes-website/
+- **사이트 주소**: https://www.metes.io/ (이전 주소: https://metes-institute.github.io/metes-website/)
 - **콘텐츠 관리**: 구글 스프레드시트 (아래 "관리자 가이드" 참고)
 - **코드 저장소**: https://github.com/METES-Institute/metes-website
 
@@ -124,7 +124,7 @@ node sync.js                  # js/data.js 재생성
 |------|------------|------|
 | GitHub 조직 `METES-Institute` | github.com/METES-Institute | 클라이언트 계정을 Owner로 초대 필요 |
 | 레포 `metes-website` | 조직 소유로 이전 완료 | ✅ |
-| GitHub Pages | metes-institute.github.io/metes-website | ✅ 작동 중 |
+| GitHub Pages | www.metes.io (커스텀 도메인, CNAME 파일) | ⏳ DNS 설정 필요 |
 | GitHub 토큰 (`METESWeB`) | Apps Script 스크립트 속성 `GITHUB_TOKEN` | ✅ 무기한, metes-website 한정 |
 | 구글 스프레드시트 (콘텐츠 원본) | 시트 소유 계정 확인 | 클라이언트 구글 계정으로 소유권 이전 권장 |
 | 구글 드라이브 이미지 폴더 5개 (members/articles/news/curriculum/home) | 시트와 동일 | 클라이언트 구글 계정으로 소유권 이전 권장 |
@@ -133,9 +133,9 @@ node sync.js                  # js/data.js 재생성
 
 ---
 
-## 4부. 랜딩페이지 리뉴얼 초안 (`landing.html`) 콘텐츠 관리
+## 4부. 랜딩페이지 리뉴얼 초안 (`index.html`(구 landing.html)) 콘텐츠 관리
 
-`landing.html`은 원페이지 랜딩 리뉴얼 **초안**입니다. 아직 `index.html`을 대체하지 않았고,
+`index.html`(구 landing.html)은 원페이지 랜딩 리뉴얼 **초안**입니다. `landing.html`에서 `index.html`로 이름을 바꿔 메인 페이지가 되었고(기존 Forum 페이지는 `forum.html`),
 기존 시트(`csv/*.csv`, `js/data.js`)와도 연결되어 있지 않은 **독립된 정적 파일**입니다.
 
 이 초안의 문구·사진·숫자·이름은 전부 `content/landing.json` 한 파일에 들어 있고,
@@ -149,12 +149,12 @@ node sync.js                  # js/data.js 재생성
 | 파일 | 역할 |
 |------|------|
 | `content/landing.json` | 랜딩페이지 콘텐츠 원본. 지금 화면에 있는 실제 값이 전부 들어있음 |
-| `js/landing-render.js` | 그 JSON을 읽어 `landing.html`의 각 요소를 채우는 렌더러 |
+| `js/landing-render.js` | 그 JSON을 읽어 `index.html`(구 landing.html)의 각 요소를 채우는 렌더러 |
 | `js/inline-editor.js` | 화면 우측 하단 ✎ 버튼(또는 `Alt+Shift+E`)으로 여는 편집 모드 |
 | `admin/config.yml`, `admin/index.html` | (선택) Decap CMS — 나중에 더 정식화된 편집 화면이 필요해지면 쓸 대안. 지금 당장은 안 써도 됨 |
 | `METES_landing_content_schema.xlsx` | 같은 스키마를 엑셀로 미리 본 초안 (참고용) |
 
-`content/landing.json`이 없거나 fetch에 실패하면(오프라인 등) `landing.html`에 이미 적혀 있는
+`content/landing.json`이 없거나 fetch에 실패하면(오프라인 등) `index.html`(구 landing.html)에 이미 적혀 있는
 값이 그대로 보이도록 안전망을 넣어뒀습니다 — 페이지 자체가 깨지지는 않습니다.
 
 ### 사이트에서 바로 편집하기 (가입 없음, 처음 한 번만 준비)
