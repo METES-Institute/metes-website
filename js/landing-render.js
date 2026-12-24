@@ -116,7 +116,31 @@ function renderLandingContent(data) {
           slides[i].classList.add('active'); if (dotEls[i]) dotEls[i].classList.add('active');
           if (cap) cap.textContent = slides[i].dataset.caption;
         };
-        if (!window.__heroRotationStarted) { window.__heroRotationStarted = true; setInterval(() => go(i + 1), 5000); }
+                const restartRotation = () => {
+          clearInterval(window.__heroRotationTimer);
+          window.__heroRotationTimer = setInterval(() => go(i + 1), 5000);
+        };
+
+        dotEls.forEach((dot, index) => {
+          dot.setAttribute('role', 'button');
+          dot.setAttribute('tabindex', '0');
+          dot.setAttribute('aria-label', `슬라이드 ${index + 1}`);
+
+          const selectSlide = () => {
+            go(index);
+            restartRotation();
+          };
+
+          dot.addEventListener('click', selectSlide);
+          dot.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+              event.preventDefault();
+              selectSlide();
+            }
+          });
+        });
+
+        restartRotation();
       }
     }
   }
