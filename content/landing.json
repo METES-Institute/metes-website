@@ -20,82 +20,102 @@
     "cta2_url": "https://metes.stibee.com/",
     "slides": [
       {
+        "_image_note": "HERO-01 | Forum",
         "img": "https://lh3.googleusercontent.com/d/1R29gIoLoX8Zz_dFiVePgF7i0r1GaU32K=w1600",
         "caption": "METES Forum"
       },
       {
+        "_image_note": "HERO-02 | Forum",
         "img": "https://lh3.googleusercontent.com/d/18WGuaZC8qZf9Jdjigh17z_0x1oHSREzM=w1600",
         "caption": "METES Forum"
       },
       {
+        "_image_note": "HERO-03 | Core",
         "img": "https://lh3.googleusercontent.com/d/1aNKWBvs-OimG-Byc-4DKZZAd9gqgLQdA=w1600",
         "caption": "METES Core"
       },
       {
-        "img": "https://lh3.googleusercontent.com/d/1EzssO0frnSpHo151TKboyphNrBaz8Vd8=w1600",
-        "caption": "METES Core"
+        "_image_note": "HERO-04 | Forum",
+        "img": "https://lh3.googleusercontent.com/d/1ZZ3nf1SJZqmruPfFQL6vJjpaEs_w85Ci=w1600",
+        "caption": "METES Forum"
       },
       {
+        "_image_note": "HERO-05 | Forum",
         "img": "https://lh3.googleusercontent.com/d/1vd3NX3W_8Qttxo185WifRuym9EIlsS8-=w1600",
         "caption": "METES Forum"
       },
       {
-        "img": "https://lh3.googleusercontent.com/d/1GRSDJaCxdRPokkY9xMP1zmL357AhlLdC=w1600",
+        "_image_note": "HERO-06 | Forum",
+        "img": "https://lh3.googleusercontent.com/d/1LBWZHS4nRHBGnu9qZ4LUY4LcQt4YL78n=w1600",
         "caption": "METES Forum"
       },
       {
+        "_image_note": "HERO-07 | Core",
         "img": "https://lh3.googleusercontent.com/d/126LLaA9r2oUDULPJCS9zNuRHSsjXV-yc=w1600",
         "caption": "METES Core"
       },
       {
+        "_image_note": "HERO-08 | Core",
         "img": "https://lh3.googleusercontent.com/d/1AuOnavG7_ksb64UzDH4Md3mG5RNoZsnY=w1600",
         "caption": "METES Core"
       },
       {
+        "_image_note": "HERO-09 | Forum",
         "img": "https://lh3.googleusercontent.com/d/1NnRQHDsg7zcmDbMukEQ0N0odyJSNun0w=w1600",
         "caption": "METES Forum"
       },
       {
+        "_image_note": "HERO-10 | Core",
         "img": "https://lh3.googleusercontent.com/d/1TObdes3JtO0HMedlBtATfFXyMi4ddsaH=w1600",
         "caption": "METES Core"
       },
       {
+        "_image_note": "HERO-11 | Core",
         "img": "https://lh3.googleusercontent.com/d/1V7Ow_nLjbmPLUHxID4rZms8fK59vBAz4=w1600",
         "caption": "METES Core"
       },
       {
+        "_image_note": "HERO-12 | Forum",
         "img": "https://lh3.googleusercontent.com/d/1vNY4o3rUxza-eKrpQqHj4cVEvjXkVDFu=w1600",
         "caption": "METES Forum"
       },
       {
+        "_image_note": "HERO-13 | Core",
         "img": "https://lh3.googleusercontent.com/d/1VlE4XRWNvzj22h-4ppLWtT_Zlq32AZ5c=w1600",
         "caption": "METES Core"
       },
       {
+        "_image_note": "HERO-14 | Forum",
         "img": "https://lh3.googleusercontent.com/d/1v9mrU-PGVwcVNh2GD2-gLbjb-A_Zh0ng=w1600",
         "caption": "METES Forum"
       },
       {
+        "_image_note": "HERO-15 | Core",
         "img": "https://lh3.googleusercontent.com/d/1hf1QVqPkgoeZaQIzz18h1bauvzyasXsy=w1600",
         "caption": "METES Core"
       },
       {
+        "_image_note": "HERO-16 | Core",
         "img": "https://lh3.googleusercontent.com/d/1-NT2IpDgdsvGtSs64ijI1LlL8fYGmSZn=w1600",
         "caption": "METES Core"
       },
       {
-        "img": "https://lh3.googleusercontent.com/d/1VlE4XRWNvzj22h-4ppLWtT_Zlq32AZ5c=w1600",
-        "caption": "METES Core"
+        "_image_note": "HERO-17 | Forum",
+        "img": "https://lh3.googleusercontent.com/d/10Qz4zyWwHSwL1oU35FDCeQAnXdTgz6QC=w1600",
+        "caption": "METES Forum"
       },
       {
+        "_image_note": "HERO-18 | Core",
         "img": "https://lh3.googleusercontent.com/d/1tZ8BHDjCExnXWSaTWOqlOmv8h0UNX5br=w1600",
         "caption": "METES Core"
       },
       {
+        "_image_note": "HERO-19 | Core",
         "img": "https://lh3.googleusercontent.com/d/1vm7EOEAqVG1HoxgW34H4s0yVaUan6Dx1=w1600",
         "caption": "METES Core"
       },
       {
+        "_image_note": "HERO-20 | Core",
         "img": "https://lh3.googleusercontent.com/d/1xwke08nHHEbls_-m0xi_yJOUx5QH9MGc=w1600",
         "caption": "METES Core"
       }
@@ -427,6 +447,7 @@
     "badge": "Cohort 5",
     "title": "Now\nOpen.",
     "desc": "현재 Cohort 5 모집 중. 결원이 발생하는 경우 Learning Block 중간 합류도 가능합니다.",
+    "_image_note": "CTA-01 | 하단 모집 안내 배경",
     "bg_image": "https://lh3.googleusercontent.com/d/12hUMTo4RrOGm8g3CfOQrkp2fTga4AZKD=w1600"
   },
   "footer": {
