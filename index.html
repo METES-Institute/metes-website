@@ -245,7 +245,7 @@ img { display: block; max-width: 100%; }
 
 .hero-foot {
   position: absolute; left: var(--gutter); right: var(--gutter); bottom: 28px;
-  display: flex; align-items: flex-end; justify-content: space-between; gap: 19px;
+  display: flex; align-items: flex-end; justify-content: center; gap: 19px;
   font-family: var(--display);
   font-variation-settings: 'wdth' 100, 'wght' 500;
   font-size: var(--fs-micro); letter-spacing: .16em; text-transform: uppercase; opacity: .85;
@@ -255,7 +255,7 @@ img { display: block; max-width: 100%; }
 .hero-dots span::after { content: ''; position: absolute; inset: 0; background: #fff; transform: scaleX(0); transform-origin: left; }
 .hero-dots span.active::after { animation: fill 5s linear forwards; }
 @keyframes fill { to { transform: scaleX(1); } }
-.hero-caption { text-align: right; }
+.hero-caption { position: absolute; right: 0; bottom: 0; text-align: right; }
 
 /* ── Marquee band ── */
 .marquee { display: flex; width: max-content; will-change: transform; }
