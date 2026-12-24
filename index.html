@@ -251,7 +251,8 @@ img { display: block; max-width: 100%; }
   font-size: var(--fs-micro); letter-spacing: .16em; text-transform: uppercase; opacity: .85;
 }
 .hero-dots { display: flex; gap: 7px; }
-.hero-dots span { width: 28px; height: 3px; background: rgba(255,255,255,.35); border-radius: 0; overflow: hidden; position: relative; }
+.hero-dots span { width: 28px; height: 3px; background: rgba(255,255,255,.35); border-radius: 0; position: relative; cursor: pointer; }
+.hero-dots span::before { content: ''; position: absolute; inset: -10px -2px; }
 .hero-dots span::after { content: ''; position: absolute; inset: 0; background: #fff; transform: scaleX(0); transform-origin: left; }
 .hero-dots span.active::after { animation: fill 5s linear forwards; }
 @keyframes fill { to { transform: scaleX(1); } }
@@ -890,7 +891,7 @@ document.querySelectorAll('.reveal, #timeline').forEach(el => io.observe(el));
 <!-- content/landing.json을 읽어 위 fallback 콘텐츠를 실제 값으로 덮어씀 -->
 <!-- ?v= 뒤 숫자는 js 파일을 고칠 때마다 올려주세요 — GitHub Pages의 CDN이 이 파일을
      최대 10분간 캐싱해서, 쿼리 없이 그대로 두면 방금 올린 수정사항이 안 보일 수 있습니다 -->
-<script src="js/landing-render.js?v=20261018b"></script>
+<script src="js/landing-render.js?v=20261224a"></script>
 <!-- 화면 우측 하단 ✎ 버튼(또는 Alt+Shift+E) — GitHub 토큰으로 로그인해 바로 편집·저장 -->
 <script src="js/inline-editor.js?v=20261018b"></script>
 </body>
