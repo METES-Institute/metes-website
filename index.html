@@ -251,9 +251,10 @@ img { display: block; max-width: 100%; }
   font-size: var(--fs-micro); letter-spacing: .16em; text-transform: uppercase; opacity: .85;
 }
 .hero-dots { display: flex; gap: 7px; }
-.hero-dots span { width: 28px; height: 3px; background: rgba(255,255,255,.35); border-radius: 0; position: relative; cursor: pointer; }
-.hero-dots span::before { content: ''; position: absolute; inset: -10px -2px; }
-.hero-dots span::after { content: ''; position: absolute; inset: 0; background: #fff; transform: scaleX(0); transform-origin: left; }
+.hero-dots span { width: 28px; height: 19px; margin: -8px 0; position: relative; cursor: pointer; }
+.hero-dots span::before { content: ''; position: absolute; top: 8px; left: 0; right: 0; height: 3px; background: rgba(255,255,255,.35); }
+.hero-dots span::after { content: ''; position: absolute; top: 8px; left: 0; right: 0; height: 3px; background: #fff; transform: scaleX(0); transform-origin: left; }
+.hero-dots span:hover::before { background: rgba(255,255,255,.7); }
 .hero-dots span.active::after { animation: fill 5s linear forwards; }
 @keyframes fill { to { transform: scaleX(1); } }
 .hero-caption { position: absolute; right: 0; bottom: 20px; text-align: right; }
